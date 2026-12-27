@@ -68,3 +68,20 @@ Learned basic file and directory management commands in Linux and understood the
 ### Practical Status
 
 Completed basic file and directory management theory and documentation.
+## Users and Permissions
+
+### Basic Commands
+
+1. **whoami** – Displays the current username.
+2. **who** – Shows logged-in users.
+3. **id** – Displays user ID and group ID.
+4. **chmod** – Changes file permissions.
+5. **chown** – Changes file ownership.
+
+### Learning Outcome
+
+Learned the basics of Linux users, groups and file permissions.
+
+### Practical Status
+
+Completed basic theory and documentation of Linux users and permissions.
