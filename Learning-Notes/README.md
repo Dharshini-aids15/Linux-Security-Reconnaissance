@@ -206,4 +206,31 @@ Understood network packets and the basic purpose of Wireshark in network traffic
 
 ### 5. Practical Status
 
-Completed Wireshark fundamentals theory and documentation. Practical exercises pending.
+Completed Wireshark fundamentals theory and documentation. Practical exercises pending
+.## Burp Suite – Web Application Security
+
+### 1. Introduction
+
+Burp Suite is a platform used to assess web application security in authorised testing environments.
+
+### 2. Important Concepts
+
+1. **HTTP Request** – Message sent by a client to a web server.
+2. **HTTP Response** – Message returned by a server.
+3. **Proxy** – Helps inspect communication between a browser and a web server.
+4. **Scope** – Defines which applications are included in an authorised test.
+5. **Repeater** – A feature used to review requests in a controlled test environment.
+
+### 3. Uses of Burp Suite
+
+- Understand HTTP communication.
+- Inspect requests and responses in a training application.
+- Learn web application security concepts.
+
+### 4. Learning Outcome
+
+Understood the basic purpose and features of Burp Suite in web application security.
+
+### 5. Practical Status
+
+Completed Burp Suite fundamentals theory and documentation. Practical exercises pending.
