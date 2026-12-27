@@ -176,4 +176,34 @@ Understood the basic purpose of Nmap and learned how network reconnaissance help
 
 ### 5. Practical Status
 
-Completed Nmap fundamentals theory and documentation. Practical exercises pending.
+Completed Nmap fundamentals theory and documentation. Practical exercises pending
+.
+## Wireshark – Network Traffic Analysis
+
+### 1. Introduction
+
+Wireshark is an open-source network protocol analyzer used to study network communication.
+
+### 2. Important Concepts
+
+1. **Packet** – A small unit of data transmitted over a network.
+2. **Protocol** – Rules used for network communication.
+3. **TCP** – Provides reliable data transmission.
+4. **UDP** – Provides connectionless data transmission.
+5. **DNS Traffic** – Network communication related to domain name resolution.
+6. **Packet Capture** – Recording network packets for analysis.
+
+### 3. Uses of Wireshark
+
+- Network troubleshooting.
+- Protocol analysis.
+- Network communication learning.
+- Security education.
+
+### 4. Learning Outcome
+
+Understood network packets and the basic purpose of Wireshark in network traffic analysis.
+
+### 5. Practical Status
+
+Completed Wireshark fundamentals theory and documentation. Practical exercises pending.
