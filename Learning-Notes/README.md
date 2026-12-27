@@ -148,3 +148,32 @@ Learned basic networking concepts, IP addressing, network devices and communicat
 ### 4. Practical Status
 
 Completed basic network fundamentals theory and documentation.
+## Nmap – Network Reconnaissance
+
+### 1. Introduction
+
+Nmap (Network Mapper) is a network discovery and security auditing tool.
+
+### 2. Important Concepts
+
+1. **Host Discovery** – Identifies active devices in an authorised network.
+2. **IP Address** – Identifies a device on a network.
+3. **Port** – A communication endpoint used by applications.
+4. **Open Port** – A port accepting network connections.
+5. **Closed Port** – A port that is not accepting connections.
+6. **Service Detection** – Identifies services running on a system.
+
+### 3. Uses of Nmap
+
+- Network inventory.
+- Network discovery.
+- Security auditing.
+- Service identification.
+
+### 4. Learning Outcome
+
+Understood the basic purpose of Nmap and learned how network reconnaissance helps identify devices and services in authorised environments.
+
+### 5. Practical Status
+
+Completed Nmap fundamentals theory and documentation. Practical exercises pending.
