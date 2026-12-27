@@ -45,6 +45,4 @@ Internship
 
 Codomax Digital Solutions
 
-Student: S. DHARSHINI
-Department: Artificial Intelligence and Data Science
-Year: 2nd Year
+
