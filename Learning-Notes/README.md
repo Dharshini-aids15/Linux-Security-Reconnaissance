@@ -51,3 +51,20 @@ I learned the basic concepts of Linux file and directory management.
 ## Practice Status
 
 Theory studied. Practical exercises are pending.
+## File and Directory Management
+
+### Basic Commands
+
+1. **touch** – Creates an empty file.
+2. **mkdir** – Creates a new directory.
+3. **cp** – Copies files and directories.
+4. **mv** – Moves or renames files.
+5. **rm** – Removes files.
+
+### Learning Outcome
+
+Learned basic file and directory management commands in Linux and understood their purposes.
+
+### Practical Status
+
+Completed basic file and directory management theory and documentation.
