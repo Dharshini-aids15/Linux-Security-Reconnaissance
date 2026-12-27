@@ -85,3 +85,20 @@ Learned the basics of Linux users, groups and file permissions.
 ### Practical Status
 
 Completed basic theory and documentation of Linux users and permissions.
+## Process Management
+
+### Basic Commands
+
+1. **ps** – Displays running processes.
+2. **top** – Shows system processes and resource usage.
+3. **pidof** – Finds the process ID of a program.
+4. **jobs** – Displays background jobs.
+5. **kill** – Sends a signal to a process.
+
+### Learning Outcome
+
+Learned the basics of Linux process management and understood how processes work.
+
+### Practical Status
+
+Completed basic theory and documentation of Linux process management.
