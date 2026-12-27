@@ -24,3 +24,30 @@ I learned the basic Linux commands and understood their purpose in Linux operati
 ## Practical Status
 
 Completed basic Linux command theory and documentation.
+## File and Directory Management
+
+### 1. touch
+Creates an empty file.
+
+### 2. mkdir
+Creates a new directory.
+
+### 3. cp
+Copies files and directories.
+
+### 4. mv
+Moves or renames files.
+
+### 5. rm
+Removes files. Use carefully.
+
+### 6. cat
+Displays file contents.
+
+## Learning Outcome
+
+I learned the basic concepts of Linux file and directory management.
+
+## Practice Status
+
+Theory studied. Practical exercises are pending.
