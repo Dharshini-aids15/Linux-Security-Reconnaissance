@@ -121,3 +121,30 @@ Learned fundamental cybersecurity concepts and understood the importance of prot
 ### Practical Status
 
 Completed basic cybersecurity theory and documentation.
+## Network Fundamentals
+
+### 1. Basic Network Concepts
+
+1. **IP Address** – Identifies a device on a network.
+2. **MAC Address** – A unique hardware address assigned to a network interface.
+3. **Router** – Connects different networks.
+4. **Switch** – Connects devices within a local network.
+5. **DNS** – Converts domain names into IP addresses.
+6. **DHCP** – Automatically assigns IP addresses to devices.
+7. **HTTP** – Protocol used for web communication.
+8. **HTTPS** – Provides encrypted web communication.
+
+### 2. Network Types
+
+1. LAN – Local Area Network.
+2. WAN – Wide Area Network.
+3. WLAN – Wireless Local Area Network.
+4. MAN – Metropolitan Area Network.
+
+### 3. Learning Outcome
+
+Learned basic networking concepts, IP addressing, network devices and communication protocols.
+
+### 4. Practical Status
+
+Completed basic network fundamentals theory and documentation.
