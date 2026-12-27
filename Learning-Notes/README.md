@@ -102,3 +102,22 @@ Learned the basics of Linux process management and understood how processes work
 ### Practical Status
 
 Completed basic theory and documentation of Linux process management.
+## Cybersecurity Basics
+
+### Important Concepts
+
+1. **Confidentiality** – Protects sensitive information.
+2. **Integrity** – Maintains data accuracy.
+3. **Availability** – Ensures systems are accessible.
+4. **Authentication** – Verifies user identity.
+5. **Authorization** – Controls access to resources.
+6. **Firewall** – Helps protect networks from unauthorised access.
+7. **Encryption** – Converts data into a protected format.
+
+### Learning Outcome
+
+Learned fundamental cybersecurity concepts and understood the importance of protecting information and systems.
+
+### Practical Status
+
+Completed basic cybersecurity theory and documentation.
